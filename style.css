@@ -1,0 +1,155 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:hsl(221, 100%, 96%);
+    font-family:'Hanken Grotesk', sans-serif;
+}
+
+.container{
+    display:flex;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 30px 60px rgba(0,0,0,0.15);
+}
+
+
+.first-card{
+    width:280px;
+    padding:40px;
+    text-align:center;
+    color:white;
+    background:linear-gradient(to bottom,
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
+    );
+}
+
+.topic-1{
+    opacity:0.7;
+    font-size:18px;
+}
+
+.grade{
+    width:180px;
+    height:180px;
+    margin:25px auto;
+    border-radius:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        to bottom,
+        hsla(256, 72%, 46%, 1),
+        hsla(241, 72%, 46%, 0)
+    );
+}
+
+.num-1{
+    font-size:72px;
+    font-weight:800;
+    margin:0;
+}
+
+.num-2{
+    margin:0;
+    opacity:0.5;
+}
+
+.expression{
+    font-size:24px;
+    font-weight:700;
+}
+
+.description{
+    font-size:16px;
+    opacity:0.7;
+    line-height:1.4;
+}
+
+
+.second-card{
+    width:280px;
+    padding:35px;
+    background:white;
+}
+
+.second-card h2{
+    margin-bottom:20px;
+}
+
+
+.reaction,
+.memory,
+.verbal,
+.visual{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px;
+    border-radius:10px;
+    margin:12px 0;
+}
+
+
+.reaction{
+    background:hsla(0, 100%, 67%, 0.08);
+    color:hsl(0, 100%, 67%);
+}
+
+.memory{
+    background:hsla(39, 100%, 56%, 0.08);
+    color:hsl(39, 100%, 56%);
+}
+
+.verbal{
+    background:hsla(166, 100%, 37%, 0.08);
+    color:hsl(166, 100%, 37%);
+}
+
+.visual{
+    background:hsla(234, 85%, 45%, 0.08);
+    color:hsl(234, 85%, 45%);
+}
+
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+
+.num{
+    color:black;
+    font-weight:700;
+}
+
+.numbr{
+    color:black;
+    opacity:0.5;
+}
+
+
+.button{
+    width:100%;
+    height:50px;
+    border:none;
+    border-radius:30px;
+    margin-top:20px;
+    background:hsl(224, 30%, 27%);
+    color:white;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.button:hover{
+    background:linear-gradient(
+        to right,
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
+    );
+}
